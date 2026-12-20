@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АвтоЗапчасти — магазин автозапчастей</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<header>
+    <div class="container header-inner">
+        <div class="logo">Авто<span>Запчасти</span></div>
+        <nav class="main-nav" aria-label="Основное меню">
+            <ul>
+                <li><a href="index.html" aria-current="page">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="product.html">Товар</a></li>
+                <li><a href="about.html">О компании</a></li>
+                <li><a href="delivery.html">Доставка</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+                <li><a href="feedback.html">Отзывы</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <div class="header-phone">+7 (800) 123-45-67<small>Ежедневно 9:00–20:00</small></div>
+            <button class="cart-btn" data-open-cart aria-label="Открыть корзину">🛒 Корзина <span id="cartCount">0</span></button>
+        </div>
+    </div>
+</header>
+
+<main id="main">
+    <section class="hero">
+        <div class="container">
+            <h1>Запчасти для вашего автомобиля <span>без переплат</span></h1>
+            <p>Более 50 000 оригинальных и аналоговых деталей в наличии. Доставка по всей России от 1 дня.</p>
+            <a href="catalog.html" class="btn">Перейти в каталог</a>
+        </div>
+    </section>
+
+    <div class="layout container">
+        <aside class="side-nav" aria-label="Вспомогательное меню">
+            <h2>Навигация по странице</h2>
+            <ul>
+                <li><a href="#categories" class="active">Категории</a></li>
+                <li><a href="#popular">Популярное</a></li>
+                <li><a href="#advantages">Преимущества</a></li>
+            </ul>
+        </aside>
+
+        <div>
+            <section id="categories">
+                <h2 class="section-title">Категории запчастей</h2>
+                <div class="categories">
+                    <div class="category-card cat-engine" onclick="filterCategory('engine', this)" role="button" tabindex="0" aria-pressed="false">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                        <h3>Двигатель</h3>
+                    </div>
+                    <div class="category-card cat-brakes" onclick="filterCategory('brakes', this)" role="button" tabindex="0" aria-pressed="false">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="3" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="21"/><line x1="3" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="21" y2="12"/></svg>
+                        <h3>Тормозная система</h3>
+                    </div>
+                    <div class="category-card cat-suspension" onclick="filterCategory('suspension', this)" role="button" tabindex="0" aria-pressed="false">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/><circle cx="12" cy="12" r="3"/></svg>
+                        <h3>Подвеска</h3>
+                    </div>
+                    <div class="category-card cat-electric" onclick="filterCategory('electric', this)" role="button" tabindex="0" aria-pressed="false">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                        <h3>Электрика</h3>
+                    </div>
+                    <div class="category-card cat-tires" onclick="filterCategory('tires', this)" role="button" tabindex="0" aria-pressed="false">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="3" x2="12" y2="9"/><line x1="12" y1="15" x2="12" y2="21"/><line x1="3" y1="12" x2="9" y2="12"/><line x1="15" y1="12" x2="21" y2="12"/></svg>
+                        <h3>Шины и диски</h3>
+                    </div>
+                    <div class="category-card cat-oils" onclick="filterCategory('oils', this)" role="button" tabindex="0" aria-pressed="false">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                        <h3>Масла и жидкости</h3>
+                    </div>
+                </div>
+            </section>
+
+            <section id="popular">
+                <h2 class="section-title">Популярные товары</h2>
+                <div class="products">
+                    <div class="product-card" data-category="engine">
+                        <div class="product-image engine">🛢️</div>
+                        <div class="product-body">
+                            <div class="product-brand">MANN-FILTER</div>
+                            <div class="product-name">Масляный фильтр W 914/2</div>
+                            <div class="product-price">890 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Масляный фильтр W 914/2" data-price="890" data-icon="🛢️">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="brakes">
+                        <div class="product-image brakes">🛑</div>
+                        <div class="product-body">
+                            <div class="product-brand">BREMBO</div>
+                            <div class="product-name">Тормозные колодки P 06 011</div>
+                            <div class="product-price">3 450 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Тормозные колодки P 06 011" data-price="3450" data-icon="🛑">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="suspension">
+                        <div class="product-image suspension">⚙️</div>
+                        <div class="product-body">
+                            <div class="product-brand">LEMFÖRDER</div>
+                            <div class="product-name">Шаровая опора 30 790 001</div>
+                            <div class="product-price">1 280 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Шаровая опора 30 790 001" data-price="1280" data-icon="⚙️">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="electric">
+                        <div class="product-image electric">💡</div>
+                        <div class="product-body">
+                            <div class="product-brand">PHILIPS</div>
+                            <div class="product-name">Лампа H7 12V 55W</div>
+                            <div class="product-price">540 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Лампа H7 12V 55W" data-price="540" data-icon="💡">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="tires">
+                        <div class="product-image tires">🛞</div>
+                        <div class="product-body">
+                            <div class="product-brand">MICHELIN</div>
+                            <div class="product-name">Шина Primacy 4 205/55 R16</div>
+                            <div class="product-price">8 990 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Шина Primacy 4 205/55 R16" data-price="8990" data-icon="🛞">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="oils">
+                        <div class="product-image oils">🧴</div>
+                        <div class="product-body">
+                            <div class="product-brand">CASTROL</div>
+                            <div class="product-name">Моторное масло EDGE 5W-30, 4л</div>
+                            <div class="product-price">4 290 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Моторное масло EDGE 5W-30, 4л" data-price="4290" data-icon="🧴">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="advantages">
+                <h2 class="section-title">Почему выбирают нас</h2>
+                <div class="advantages-grid">
+                    <div class="advantage">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                        <h3>Быстрая доставка</h3>
+                        <p>Отправка в день заказа, доставка по России от 1 дня</p>
+                    </div>
+                    <div class="advantage">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                        <h3>Гарантия качества</h3>
+                        <p>Только оригинальные запчасти и проверенные аналоги</p>
+                    </div>
+                    <div class="advantage">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                        <h3>Честные цены</h3>
+                        <p>Работаем напрямую с поставщиками без наценок</p>
+                    </div>
+                    <div class="advantage">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                        <h3>Помощь в подборе</h3>
+                        <p>Консультанты помогут подобрать деталь по VIN</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h4>АвтоЗапчасти</h4>
+                <p style="font-size:14px;">Магазин автозапчастей для любых марок автомобилей. Работаем с 2015 года.</p>
+                <p style="font-size:14px; margin-top:8px;">Владелец: Семёнов Григорий</p>
+                <p style="font-size:14px;">E-mail: <a href="mailto:semenov0grigoriy@gmail.com">semenov0grigoriy@gmail.com</a></p>
+            </div>
+            <div>
+                <h4>Каталог</h4>
+                <ul>
+                    <li><a href="catalog.html">Все товары</a></li>
+                    <li><a href="catalog.html">Двигатель</a></li>
+                    <li><a href="catalog.html">Тормозная система</a></li>
+                    <li><a href="catalog.html">Подвеска</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <ul>
+                    <li>+7 (800) 123-45-67</li>
+                    <li>info@autozapchasti.ru</li>
+                    <li>г. Москва, ул. Автомобильная, 15</li>
+                    <li>Ежедневно 9:00–20:00</li>
+                </ul>
+            </div>
+            <div>
+                <h4>Информация</h4>
+                <ul>
+                    <li><a href="about.html">О компании</a></li>
+                    <li><a href="delivery.html">Доставка и оплата</a></li>
+                    <li><a href="feedback.html">Отзывы и замечания</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 АвтоЗапчасти. Разработчик: Семёнов Григорий. <a href="mailto:semenov0grigoriy@gmail.com">semenov0grigoriy@gmail.com</a>
+        </div>
+    </div>
+</footer>
+
+<div class="cart-overlay" id="cartOverlay" data-close-cart></div>
+<aside class="cart-panel" id="cartPanel" aria-label="Корзина">
+    <div class="cart-header">
+        <h3>Корзина</h3>
+        <button class="cart-close" data-close-cart aria-label="Закрыть корзину">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+        <div class="cart-total"><span>Итого:</span><span id="cartTotal">0 ₽</span></div>
+        <button class="btn cart-checkout" data-checkout>Оформить заказ</button>
+        <button class="cart-clear" data-clear-cart>Очистить корзину</button>
+    </div>
+</aside>
+
+<script src="js/script.js"></script>
+</body>
+</html>

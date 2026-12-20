@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Масляный фильтр W 914/2 — АвтоЗапчасти</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<header>
+    <div class="container header-inner">
+        <div class="logo">Авто<span>Запчасти</span></div>
+        <nav class="main-nav" aria-label="Основное меню">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="product.html" aria-current="page">Товар</a></li>
+                <li><a href="about.html">О компании</a></li>
+                <li><a href="delivery.html">Доставка</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+                <li><a href="feedback.html">Отзывы</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <div class="header-phone">+7 (800) 123-45-67<small>Ежедневно 9:00–20:00</small></div>
+            <button class="cart-btn" data-open-cart aria-label="Открыть корзину">🛒 Корзина <span id="cartCount">0</span></button>
+        </div>
+    </div>
+</header>
+
+<main id="main">
+    <div class="layout container">
+        <aside class="side-nav" aria-label="Навигация по товару">
+            <h2>На странице</h2>
+            <ul>
+                <li><a href="#description">Описание</a></li>
+                <li><a href="#specs">Характеристики</a></li>
+                <li><a href="#reviews">Отзывы</a></li>
+            </ul>
+        </aside>
+
+        <div>
+            <section>
+                <h1>Масляный фильтр W 914/2</h1>
+                <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 24px;">
+                    <div class="product-image engine" style="height:320px; font-size:120px; border-radius:12px;">🛢️</div>
+                    <div>
+                        <div class="product-brand">MANN-FILTER</div>
+                        <div class="product-price" style="font-size: 32px;">890 ₽</div>
+                        <p style="margin: 16px 0; color: var(--muted);">Оригинальный масляный фильтр для бензиновых и дизельных двигателей. Обеспечивает надёжную очистку масла и защиту двигателя.</p>
+                        <button class="btn" data-add-to-cart data-name="Масляный фильтр W 914/2" data-price="890" data-icon="🛢️">В корзину</button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="description">
+                <h2 class="section-title">Описание</h2>
+                <p>Фильтр MANN-FILTER W 914/2 — это высококачественный масляный фильтр, разработанный для надёжной фильтрации моторного масла. Подходит для большинства современных легковых автомобилей.</p>
+            </section>
+
+            <section id="specs">
+                <h2 class="section-title">Характеристики</h2>
+                <div class="table-wrap">
+                    <table>
+                        <tbody>
+                            <tr><th>Производитель</th><td>MANN-FILTER</td></tr>
+                            <tr><th>Артикул</th><td>W 914/2</td></tr>
+                            <tr><th>Тип</th><td>Масляный фильтр</td></tr>
+                            <tr><th>Высота</th><td>96 мм</td></tr>
+                            <tr><th>Диаметр</th><td>76 мм</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="reviews">
+                <h2 class="section-title">Отзывы</h2>
+                <p>Отзывов пока нет. <a href="feedback.html" style="color: var(--accent-dark); text-decoration: underline;">Оставить отзыв</a></p>
+            </section>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h4>АвтоЗапчасти</h4>
+                <p style="font-size:14px;">Владелец: Семёнов Григорий</p>
+                <p style="font-size:14px;">E-mail: <a href="mailto:semenov0grigoriy@gmail.com">semenov0grigoriy@gmail.com</a></p>
+            </div>
+            <div><h4>Каталог</h4><ul><li><a href="catalog.html">Все товары</a></li></ul></div>
+            <div><h4>Контакты</h4><ul><li>+7 (800) 123-45-67</li></ul></div>
+            <div><h4>Информация</h4><ul><li><a href="feedback.html">Отзывы</a></li></ul></div>
+        </div>
+        <div class="footer-bottom">© 2026 АвтоЗапчасти. Разработчик: Семёнов Григорий. <a href="mailto:semenov0grigoriy@gmail.com">semenov0grigoriy@gmail.com</a></div>
+    </div>
+</footer>
+
+<div class="cart-overlay" id="cartOverlay" data-close-cart></div>
+<aside class="cart-panel" id="cartPanel" aria-label="Корзина">
+    <div class="cart-header"><h3>Корзина</h3><button class="cart-close" data-close-cart aria-label="Закрыть корзину">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+        <div class="cart-total"><span>Итого:</span><span id="cartTotal">0 ₽</span></div>
+        <button class="btn cart-checkout" data-checkout>Оформить заказ</button>
+        <button class="cart-clear" data-clear-cart>Очистить корзину</button>
+    </div>
+</aside>
+
+<script src="js/script.js"></script>
+</body>
+</html>

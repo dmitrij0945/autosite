@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отзывы и замечания — АвтоЗапчасти</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<header>
+    <div class="container header-inner">
+        <div class="logo">Авто<span>Запчасти</span></div>
+        <nav class="main-nav" aria-label="Основное меню">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="product.html">Товар</a></li>
+                <li><a href="about.html">О компании</a></li>
+                <li><a href="delivery.html">Доставка</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+                <li><a href="feedback.html" aria-current="page">Отзывы</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <div class="header-phone">+7 (800) 123-45-67<small>Ежедневно 9:00–20:00</small></div>
+            <button class="cart-btn" data-open-cart aria-label="Открыть корзину">🛒 Корзина <span id="cartCount">0</span></button>
+        </div>
+    </div>
+</header>
+
+<main id="main">
+    <div class="layout container">
+        <aside class="side-nav" aria-label="Навигация по странице">
+            <h2>На странице</h2>
+            <ul>
+                <li><a href="#drag">Выбор товаров</a></li>
+                <li><a href="#form">Форма отзыва</a></li>
+            </ul>
+        </aside>
+
+        <div>
+            <section id="drag">
+                <h1>Отзывы и замечания</h1>
+                <p style="margin:16px 0;">Перетащите товары, о которых хотите оставить отзыв, в поле ниже:</p>
+
+                <div class="drag-grid">
+                    <div>
+                        <h3 style="margin-bottom:12px;">Товары</h3>
+                        <div class="draggable-item" data-name="Масляный фильтр W 914/2">🛢️ Масляный фильтр W 914/2</div>
+                        <div class="draggable-item" data-name="Тормозные колодки P 06 011">🛑 Тормозные колодки P 06 011</div>
+                        <div class="draggable-item" data-name="Шаровая опора 30 790 001">⚙️ Шаровая опора 30 790 001</div>
+                        <div class="draggable-item" data-name="Лампа H7 12V 55W">💡 Лампа H7 12V 55W</div>
+                        <div class="draggable-item" data-name="Шина Primacy 4 205/55 R16">🛞 Шина Primacy 4 205/55 R16</div>
+                    </div>
+                    <div>
+                        <h3 style="margin-bottom:12px;">Поле для отзыва</h3>
+                        <div class="drop-zone" id="dropZone">
+                            <p>Перетащите товар сюда</p>
+                            <div id="droppedItems" style="margin-top:12px;"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="form">
+                <h2 class="section-title">Форма отзыва</h2>
+                <form class="form-section" data-form data-subject="Отзыв/замечание по сайту АвтоЗапчасти">
+                    <div class="form-group">
+                        <label for="name">Имя *</label>
+                        <input type="text" id="name" name="name" required autocomplete="name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail *</label>
+                        <input type="email" id="email" name="email" required autocomplete="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Отзыв или замечание *</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Отправить</button>
+                    <div class="form-status" role="status" aria-live="polite"></div>
+                </form>
+            </section>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h4>АвтоЗапчасти</h4>
+                <p style="font-size:14px;">Магазин автозапчастей для любых марок автомобилей. Работаем с 2015 года.</p>
+                <p style="font-size:14px; margin-top:8px;">Владелец: Семёнов Григорий</p>
+                <p style="font-size:14px;">E-mail: <a href="mailto:semenov0grigoriy@gmail.com">semenov0grigoriy@gmail.com</a></p>
+            </div>
+            <div>
+                <h4>Каталог</h4>
+                <ul>
+                    <li><a href="catalog.html">Все товары</a></li>
+                    <li><a href="catalog.html">Двигатель</a></li>
+                    <li><a href="catalog.html">Тормозная система</a></li>
+                    <li><a href="catalog.html">Подвеска</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <ul>
+                    <li>+7 (800) 123-45-67</li>
+                    <li>info@autozapchasti.ru</li>
+                    <li>г. Москва, ул. Автомобильная, 15</li>
+                    <li>Ежедневно 9:00–20:00</li>
+                </ul>
+            </div>
+            <div>
+                <h4>Информация</h4>
+                <ul>
+                    <li><a href="about.html">О компании</a></li>
+                    <li><a href="delivery.html">Доставка и оплата</a></li>
+                    <li><a href="feedback.html">Отзывы и замечания</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 АвтоЗапчасти. Разработчик: Семёнов Григорий. <a href="mailto:semenov0grigoriy@gmail.com">semenov0grigoriy@gmail.com</a>
+        </div>
+    </div>
+</footer>
+
+<div class="cart-overlay" id="cartOverlay" data-close-cart></div>
+<aside class="cart-panel" id="cartPanel" aria-label="Корзина">
+    <div class="cart-header">
+        <h3>Корзина</h3>
+        <button class="cart-close" data-close-cart aria-label="Закрыть корзину">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+        <div class="cart-total"><span>Итого:</span><span id="cartTotal">0 ₽</span></div>
+        <button class="btn cart-checkout" data-checkout>Оформить заказ</button>
+        <button class="cart-clear" data-clear-cart>Очистить корзину</button>
+    </div>
+</aside>
+
+<script src="js/script.js"></script>
+</body>
+</html>

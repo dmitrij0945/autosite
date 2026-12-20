@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог запчастей — АвтоЗапчасти</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<header>
+    <div class="container header-inner">
+        <div class="logo">Авто<span>Запчасти</span></div>
+        <nav class="main-nav" aria-label="Основное меню">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html" aria-current="page">Каталог</a></li>
+                <li><a href="product.html">Товар</a></li>
+                <li><a href="about.html">О компании</a></li>
+                <li><a href="delivery.html">Доставка</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+                <li><a href="feedback.html">Отзывы</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <div class="header-phone">+7 (800) 123-45-67<small>Ежедневно 9:00–20:00</small></div>
+            <button class="cart-btn" data-open-cart aria-label="Открыть корзину">🛒 Корзина <span id="cartCount">0</span></button>
+        </div>
+    </div>
+</header>
+
+<main id="main">
+    <div class="search-section">
+        <div class="container">
+            <div class="search-box">
+                <input type="text" placeholder="Введите артикул или название детали..." id="searchInput" aria-label="Поиск по товарам">
+                <button class="btn" onclick="searchProduct()">Найти</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="layout container">
+        <aside class="side-nav" aria-label="Фильтры каталога">
+            <h2>Категории</h2>
+            <ul>
+                <li><a href="#all" onclick="filterCategory('all', this); return false;" class="active">Все товары</a></li>
+                <li><a href="#engine" onclick="filterCategory('engine', this); return false;">Двигатель</a></li>
+                <li><a href="#brakes" onclick="filterCategory('brakes', this); return false;">Тормозная система</a></li>
+                <li><a href="#suspension" onclick="filterCategory('suspension', this); return false;">Подвеска</a></li>
+                <li><a href="#electric" onclick="filterCategory('electric', this); return false;">Электрика</a></li>
+                <li><a href="#tires" onclick="filterCategory('tires', this); return false;">Шины и диски</a></li>
+                <li><a href="#oils" onclick="filterCategory('oils', this); return false;">Масла и жидкости</a></li>
+            </ul>
+        </aside>
+
+        <div>
+            <section id="products">
+                <h2 class="section-title">Все товары</h2>
+                <div class="products" id="productList">
+
+                    <div class="product-card" data-category="engine">
+                        <div class="product-image engine">🛢️</div>
+                        <div class="product-body">
+                            <div class="product-brand">MANN-FILTER</div>
+                            <div class="product-name">Масляный фильтр W 914/2</div>
+                            <div class="product-price">890 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Масляный фильтр W 914/2" data-price="890" data-icon="🛢️">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="engine">
+                        <div class="product-image engine">🔩</div>
+                        <div class="product-body">
+                            <div class="product-brand">BOSCH</div>
+                            <div class="product-name">Свечи зажигания FR7DC+, 4 шт</div>
+                            <div class="product-price">1 120 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Свечи зажигания FR7DC+, 4 шт" data-price="1120" data-icon="🔩">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="engine">
+                        <div class="product-image engine">🌬️</div>
+                        <div class="product-body">
+                            <div class="product-brand">MAHLE</div>
+                            <div class="product-name">Воздушный фильтр LX 1680</div>
+                            <div class="product-price">760 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Воздушный фильтр LX 1680" data-price="760" data-icon="🌬️">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="engine">
+                        <div class="product-image engine">⛓️</div>
+                        <div class="product-body">
+                            <div class="product-brand">GATES</div>
+                            <div class="product-name">Ремень ГРМ K015603XS</div>
+                            <div class="product-price">2 340 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Ремень ГРМ K015603XS" data-price="2340" data-icon="⛓️">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="engine">
+                        <div class="product-image engine">🔋</div>
+                        <div class="product-body">
+                            <div class="product-brand">VARTA</div>
+                            <div class="product-name">Аккумулятор Blue Dynamic 60Ач</div>
+                            <div class="product-price">7 490 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Аккумулятор Blue Dynamic 60Ач" data-price="7490" data-icon="🔋">В корзину</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="brakes">
+                        <div class="product-image brakes">🛑</div>
+                        <div class="product-body">
+                            <div class="product-brand">BREMBO</div>
+                            <div class="product-name">Тормозные колодки P 06 011</div>
+                            <div class="product-price">3 450 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Тормозные колодки P 06 011" data-price="3450" data-icon="🛑">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="brakes">
+                        <div class="product-image brakes">💿</div>
+                        <div class="product-body">
+                            <div class="product-brand">ATE</div>
+                            <div class="product-name">Тормозной диск 24.0125-0158.1</div>
+                            <div class="product-price">4 890 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Тормозной диск 24.0125-0158.1" data-price="4890" data-icon="💿">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="brakes">
+                        <div class="product-image brakes">🧯</div>
+                        <div class="product-body">
+                            <div class="product-brand">TRW</div>
+                            <div class="product-name">Тормозной суппорт BHN 276</div>
+                            <div class="product-price">9 250 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Тормозной суппорт BHN 276" data-price="9250" data-icon="🧯">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="brakes">
+                        <div class="product-image brakes">🧪</div>
+                        <div class="product-body">
+                            <div class="product-brand">LIQUI MOLY</div>
+                            <div class="product-name">Тормозная жидкость DOT 4, 1л</div>
+                            <div class="product-price">680 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Тормозная жидкость DOT 4, 1л" data-price="680" data-icon="🧪">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="brakes">
+                        <div class="product-image brakes">🔘</div>
+                        <div class="product-body">
+                            <div class="product-brand">ABS</div>
+                            <div class="product-name">Датчик ABS 31044</div>
+                            <div class="product-price">1 590 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Датчик ABS 31044" data-price="1590" data-icon="🔘">В корзину</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="suspension">
+                        <div class="product-image suspension">⚙️</div>
+                        <div class="product-body">
+                            <div class="product-brand">LEMFÖRDER</div>
+                            <div class="product-name">Шаровая опора 30 790 001</div>
+                            <div class="product-price">1 280 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Шаровая опора 30 790 001" data-price="1280" data-icon="⚙️">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="suspension">
+                        <div class="product-image suspension">🌀</div>
+                        <div class="product-body">
+                            <div class="product-brand">SACHS</div>
+                            <div class="product-name">Амортизатор 315 715</div>
+                            <div class="product-price">5 640 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Амортизатор 315 715" data-price="5640" data-icon="🌀">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="suspension">
+                        <div class="product-image suspension">🔗</div>
+                        <div class="product-body">
+                            <div class="product-brand">MOOG</div>
+                            <div class="product-name">Рычаг подвески RK620212</div>
+                            <div class="product-price">3 890 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Рычаг подвески RK620212" data-price="3890" data-icon="🔗">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="suspension">
+                        <div class="product-image suspension">🔧</div>
+                        <div class="product-body">
+                            <div class="product-brand">FEBI</div>
+                            <div class="product-name">Стойка стабилизатора 23456</div>
+                            <div class="product-price">940 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Стойка стабилизатора 23456" data-price="940" data-icon="🔧">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="suspension">
+                        <div class="product-image suspension">🧲</div>
+                        <div class="product-body">
+                            <div class="product-brand">SKF</div>
+                            <div class="product-name">Ступичный подшипник VKBA 3650</div>
+                            <div class="product-price">2 190 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Ступичный подшипник VKBA 3650" data-price="2190" data-icon="🧲">В корзину</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="electric">
+                        <div class="product-image electric">💡</div>
+                        <div class="product-body">
+                            <div class="product-brand">PHILIPS</div>
+                            <div class="product-name">Лампа H7 12V 55W</div>
+                            <div class="product-price">540 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Лампа H7 12V 55W" data-price="540" data-icon="💡">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="electric">
+                        <div class="product-image electric">🔌</div>
+                        <div class="product-body">
+                            <div class="product-brand">DENSO</div>
+                            <div class="product-name">Генератор DAN 1072</div>
+                            <div class="product-price">12 800 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Генератор DAN 1072" data-price="12800" data-icon="🔌">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="electric">
+                        <div class="product-image electric">⚡</div>
+                        <div class="product-body">
+                            <div class="product-brand">BOSCH</div>
+                            <div class="product-name">Стартер 0 001 108 146</div>
+                            <div class="product-price">9 450 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Стартер 0 001 108 146" data-price="9450" data-icon="⚡">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="electric">
+                        <div class="product-image electric">🔋</div>
+                        <div class="product-body">
+                            <div class="product-brand">HELLA</div>
+                            <div class="product-name">Катушка зажигания 5DA 358 000</div>
+                            <div class="product-price">2 780 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Катушка зажигания 5DA 358 000" data-price="2780" data-icon="🔋">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="electric">
+                        <div class="product-image electric">📡</div>
+                        <div class="product-body">
+                            <div class="product-brand">NGK</div>
+                            <div class="product-name">Датчик кислорода OZA 532</div>
+                            <div class="product-price">4 120 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Датчик кислорода OZA 532" data-price="4120" data-icon="📡">В корзину</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="tires">
+                        <div class="product-image tires">🛞</div>
+                        <div class="product-body">
+                            <div class="product-brand">MICHELIN</div>
+                            <div class="product-name">Шина Primacy 4 205/55 R16</div>
+                            <div class="product-price">8 990 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Шина Primacy 4 205/55 R16" data-price="8990" data-icon="🛞">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="tires">
+                        <div class="product-image tires">🛞</div>
+                        <div class="product-body">
+                            <div class="product-brand">NOKIAN</div>
+                            <div class="product-name">Шина Hakkapeliitta 8 205/60 R16</div>
+                            <div class="product-price">11 490 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Шина Hakkapeliitta 8 205/60 R16" data-price="11490" data-icon="🛞">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="tires">
+                        <div class="product-image tires">💿</div>
+                        <div class="product-body">
+                            <div class="product-brand">K&K</div>
+                            <div class="product-name">Литые диски КС757, R16</div>
+                            <div class="product-price">6 890 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Литые диски КС757, R16" data-price="6890" data-icon="💿">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="tires">
+                        <div class="product-image tires">⚪</div>
+                        <div class="product-body">
+                            <div class="product-brand">TRIO</div>
+                            <div class="product-name">Колпаки на колёса 15", 4 шт</div>
+                            <div class="product-price">1 290 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Колпаки на колёса 15&quot;, 4 шт" data-price="1290" data-icon="⚪">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="tires">
+                        <div class="product-image tires">🔩</div>
+                        <div class="product-body">
+                            <div class="product-brand">SCHWARZ</div>
+                            <div class="product-name">Секретки на колёса, 4 шт</div>
+                            <div class="product-price">1 050 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Секретки на колёса, 4 шт" data-price="1050" data-icon="🔩">В корзину</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="oils">
+                        <div class="product-image oils">🧴</div>
+                        <div class="product-body">
+                            <div class="product-brand">CASTROL</div>
+                            <div class="product-name">Моторное масло EDGE 5W-30, 4л</div>
+                            <div class="product-price">4 290 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Моторное масло EDGE 5W-30, 4л" data-price="4290" data-icon="🧴">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="oils">
+                        <div class="product-image oils">🛢️</div>
+                        <div class="product-body">
+                            <div class="product-brand">MOBIL</div>
+                            <div class="product-name">Моторное масло 1 5W-30, 4л</div>
+                            <div class="product-price">5 190 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Моторное масло 1 5W-30, 4л" data-price="5190" data-icon="🛢️">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="oils">
+                        <div class="product-image oils">⚙️</div>
+                        <div class="product-body">
+                            <div class="product-brand">SHELL</div>
+                            <div class="product-name">Трансмиссионное масло Spirax S5, 1л</div>
+                            <div class="product-price">1 490 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Трансмиссионное масло Spirax S5, 1л" data-price="1490" data-icon="⚙️">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="oils">
+                        <div class="product-image oils">💧</div>
+                        <div class="product-body">
+                            <div class="product-brand">FELIX</div>
+                            <div class="product-name">Антифриз G12+, 5л</div>
+                            <div class="product-price">1 290 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Антифриз G12+, 5л" data-price="1290" data-icon="💧">В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-category="oils">
+                        <div class="product-image oils">🧼</div>
+                        <div class="product-body">
+                            <div class="product-brand">SONAX</div>
+                            <div class="product-name">Омывающая жидкость -20°C, 4л</div>
+                            <div class="product-price">590 ₽</div>
+                            <button class="product-btn" data-add-to-cart data-name="Омывающая жидкость -20°C, 4л" data-price="590" data-icon="🧼">В корзину</button>
+                        </div>
+                    </div>
+
+                    <div class="no-results" id="noResults">По вашему запросу ничего не найдено</div>
+                </div>
+            </section>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h4>АвтоЗапчасти</h4>
+                <p style="font-size:14px;">Магазин автозапчастей для любых марок автомобилей.</p>
+                <p style="font-size:14px;">Владелец: Семёнов Григорий</p>
+                <p style="font-size:14px;">E-mail: <a href="mailto:semenov0grigoriy@gmail.com">semenov0grigoriy@gmail.com</a></p>
+            </div>
+            <div><h4>Каталог</h4><ul><li><a href="catalog.html">Все товары</a></li><li><a href="catalog.html">Двигатель</a></li><li><a href="catalog.html">Тормозная система</a></li></ul></div>
+            <div><h4>Контакты</h4><ul><li>+7 (800) 123-45-67</li><li>info@autozapchasti.ru</li><li>г. Москва, ул. Автомобильная, 15</li></ul></div>
+            <div><h4>Информация</h4><ul><li><a href="about.html">О компании</a></li><li><a href="delivery.html">Доставка и оплата</a></li><li><a href="feedback.html">Отзывы и замечания</a></li></ul></div>
+        </div>
+        <div class="footer-bottom">© 2026 АвтоЗапчасти. Разработчик: Семёнов Григорий. <a href="mailto:semenov0grigoriy@gmail.com">semenov0grigoriy@gmail.com</a></div>
+    </div>
+</footer>
+
+<div class="cart-overlay" id="cartOverlay" data-close-cart></div>
+<aside class="cart-panel" id="cartPanel" aria-label="Корзина">
+    <div class="cart-header"><h3>Корзина</h3><button class="cart-close" data-close-cart aria-label="Закрыть корзину">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+        <div class="cart-total"><span>Итого:</span><span id="cartTotal">0 ₽</span></div>
+        <button class="btn cart-checkout" data-checkout>Оформить заказ</button>
+        <button class="cart-clear" data-clear-cart>Очистить корзину</button>
+    </div>
+</aside>
+
+<script>
+let cart = JSON.parse(localStorage.getItem('cart') || '[]');
+function saveCart() { localStorage.setItem('cart', JSON.stringify(cart)); }
+function updateCartUI() {
+    const count = cart.reduce((sum, item) => sum + item.qty, 0);
+    const badge = document.getElementById('cartCount');
+    if (badge) badge.textContent = count;
+    const itemsEl = document.getElementById('cartItems');
+    if (!itemsEl) return;
+    if (cart.length === 0) {
+        itemsEl.innerHTML = '<div class="cart-empty">Корзина пуста</div>';
+    } else {
+        itemsEl.innerHTML = cart.map((item, i) => `
+            <div class="cart-item">
+                <div class="cart-item-icon">${item.icon || '📦'}</div>
+                <div class="cart-item-info">
+                    <div class="cart-item-name">${item.name} × ${item.qty}</div>
+                    <div class="cart-item-price">${(item.price * item.qty).toLocaleString('ru-RU')} ₽</div>
+                </div>
+                <button class="cart-item-remove" data-index="${i}" aria-label="Удалить ${item.name}">×</button>
+            </div>
+        `).join('');
+    }
+    const total = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+    const totalEl = document.getElementById('cartTotal');
+    if (totalEl) totalEl.textContent = total.toLocaleString('ru-RU') + ' ₽';
+}
+function openCart() {
+    document.getElementById('cartPanel')?.classList.add('open');
+    document.getElementById('cartOverlay')?.classList.add('open');
+    document.body.style.overflow = 'hidden';
+}
+function closeCart() {
+    document.getElementById('cartPanel')?.classList.remove('open');
+    document.getElementById('cartOverlay')?.classList.remove('open');
+    document.body.style.overflow = '';
+}
+function showNotification(text) {
+    const old = document.querySelector('.toast');
+    if (old) old.remove();
+    const toast = document.createElement('div');
+    toast.className = 'toast';
+    toast.textContent = text;
+    toast.style.cssText = `position:fixed;bottom:24px;right:24px;background:#1a1d24;color:#fff;padding:14px 22px;border-radius:10px;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,0.25);z-index:999;max-width:320px;`;
+    document.body.appendChild(toast);
+    setTimeout(() => { toast.style.opacity = '0'; toast.style.transition = 'opacity 0.3s'; setTimeout(() => toast.remove(), 300); }, 2500);
+}
+document.addEventListener('click', function (e) {
+    const addBtn = e.target.closest('[data-add-to-cart]');
+    if (addBtn) {
+        const name = addBtn.dataset.name;
+        const price = Number(addBtn.dataset.price);
+        const icon = addBtn.dataset.icon || '📦';
+        const existing = cart.find(item => item.name === name);
+        if (existing) existing.qty++; else cart.push({ name, price, icon, qty: 1 });
+        saveCart(); updateCartUI();
+        showNotification('Товар «' + name + '» добавлен в корзину');
+        return;
+    }
+    const removeBtn = e.target.closest('.cart-item-remove');
+    if (removeBtn) { cart.splice(Number(removeBtn.dataset.index), 1); saveCart(); updateCartUI(); return; }
+    if (e.target.closest('[data-open-cart]')) { openCart(); return; }
+    if (e.target.closest('[data-close-cart]') || e.target.id === 'cartOverlay') { closeCart(); return; }
+    if (e.target.closest('[data-clear-cart]')) { if (cart.length && confirm('Очистить корзину?')) { cart = []; saveCart(); updateCartUI(); } return; }
+    if (e.target.closest('[data-checkout]')) {
+        if (cart.length === 0) { showNotification('Корзина пуста — добавьте товары'); return; }
+        showNotification('Заказ оформлен! Мы свяжемся с вами.');
+        cart = []; saveCart(); updateCartUI(); closeCart(); return;
+    }
+});
+function filterCategory(category, el) {
+    document.querySelectorAll('.category-card').forEach(c => { c.classList.remove('active'); c.setAttribute('aria-pressed', 'false'); });
+    if (el) { el.classList.add('active'); el.setAttribute('aria-pressed', 'true'); }
+    let visible = 0;
+    document.querySelectorAll('.product-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) { card.style.display = ''; visible++; }
+        else { card.style.display = 'none'; }
+    });
+    const noRes = document.getElementById('noResults');
+    if (noRes) noRes.style.display = visible === 0 ? 'block' : 'none';
+    const productsEl = document.getElementById('products');
+    if (productsEl) productsEl.scrollIntoView({ behavior: 'smooth' });
+}
+function searchProduct() {
+    const input = document.getElementById('searchInput');
+    if (!input) return;
+    const query = input.value.trim().toLowerCase();
+    let visible = 0;
+    document.querySelectorAll('.product-card').forEach(card => {
+        const name = card.querySelector('.product-name')?.textContent.toLowerCase() || '';
+        const brand = card.querySelector('.product-brand')?.textContent.toLowerCase() || '';
+        if (query === '' || name.includes(query) || brand.includes(query)) { card.style.display = ''; visible++; }
+        else { card.style.display = 'none'; }
+    });
+    const noRes = document.getElementById('noResults');
+    if (noRes) noRes.style.display = visible === 0 ? 'block' : 'none';
+}
+document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.form-group input, .form-group textarea, .form-group select').forEach(field => {
+        field.addEventListener('focus', function () { this.parentElement.classList.add('focused'); });
+        field.addEventListener('blur', function () { this.parentElement.classList.remove('focused'); });
+    });
+    document.querySelectorAll('form[data-form]').forEach(form => {
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            const status = form.querySelector('.form-status');
+            const name = form.querySelector('[name="name"]')?.value.trim() || '';
+            const email = form.querySelector('[name="email"]')?.value.trim() || '';
+            const message = form.querySelector('[name="message"]')?.value.trim() || '';
+            if (!name || !email || !message) {
+                if (status) { status.className = 'form-status error'; status.textContent = 'Пожалуйста, заполните все обязательные поля.'; }
+                return;
+            }
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                if (status) { status.className = 'form-status error'; status.textContent = 'Введите корректный e-mail.'; }
+                return;
+            }
+            const subject = encodeURIComponent(form.dataset.subject || 'Сообщение с сайта АвтоЗапчасти');
+            const body = encodeURIComponent(`Имя: ${name}\nE-mail: ${email}\n\nСообщение:\n${message}`);
+            window.location.href = `mailto:semenov0grigoriy@gmail.com?subject=${subject}&body=${body}`;
+            if (status) { status.className = 'form-status success'; status.textContent = 'Спасибо! Форма отправлена. Откроется почтовый клиент для подтверждения.'; }
+            setTimeout(() => { form.reset(); if (status) setTimeout(() => { status.className = 'form-status'; status.textContent = ''; }, 4000); }, 1500);
+        });
+    });
+    const searchInput = document.getElementById('searchInput');
+    if (searchInput) searchInput.addEventListener('keypress', function (e) { if (e.key === 'Enter') { e.preventDefault(); searchProduct(); } });
+    updateCartUI();
+});
+</script>
+</body>
+</html>
